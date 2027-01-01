@@ -13,6 +13,8 @@ Third-party skills Goava uses in its build. All were read before copying; none m
 | tracing-upstream-lineage | Trace upstream lineage | Apache-2.0 | astronomer/agents | Lineage, matches the catalog's lineage features |
 | tracing-downstream-lineage | Trace downstream impact | Apache-2.0 | astronomer/agents | Impact analysis |
 | checking-freshness | Check data freshness | Apache-2.0 | astronomer/agents | Data quality and observability |
+| cognitive-walkthrough | Walk one task as a first-time user, with four questions at each step | MIT | mastepanoski/claude-skills | User acceptance testing: finds where a job breaks for each role |
+| nielsen-heuristics-audit | Review screens against Nielsen's ten usability heuristics, with severities | MIT | mastepanoski/claude-skills | User acceptance testing: finds what misleads on a screen |
 
 ## Rule
 

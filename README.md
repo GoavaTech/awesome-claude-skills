@@ -254,6 +254,9 @@
 - [varlock-claude-skill](https://github.com/wrsmith108/varlock-claude-skill) - Secure environment variable management ensuring secrets never appear in Claude sessions, terminals, logs, or git commits.
 - [sanitize](https://github.com/agentward-ai/agentward/tree/main/agentward-sanitize-skill) - Detect and redact PII from text files — 15 categories (SSNs, credit cards, API keys, etc.), zero dependencies, all processing local.
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Toolkit for interacting with and testing local web applications using Playwright.
+- [uat-testing](https://github.com/ooiyeefei/ccc/tree/main/skills/uat-testing) - Turn a spec or branch into acceptance test cases, run them in a browser, and report pass or fail with screenshots.
+- [cognitive-walkthrough](https://github.com/mastepanoski/claude-skills/tree/main/skills/cognitive-walkthrough) - Walk one task as a first-time user and find where it confuses or stops them.
+- [nielsen-heuristics-audit](https://github.com/mastepanoski/claude-skills/tree/main/skills/nielsen-heuristics-audit) - Review an interface against Nielsen's ten usability heuristics, with severity ratings.
 - [shellward-security-guide](https://github.com/jnMetaCode/shellward/tree/main/skills/security-guide) - AI agent security guide for prompt injection, DLP, dangerous command blocking, and PII scanning.
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) - Analyze binaries and applications using the REA reverse-engineering skill.
 
